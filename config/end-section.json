@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "profiles": {
+    "knowledge": {"name": "求知研究院", "english": "KNOWLEDGE LAB", "tagline": "理解原理，解决问题"},
+    "lab": {"name": "加号实验室", "english": "PLUS LAB", "tagline": "项目、实践与持续学习"}
+  },
+  "defaults": {
+    "enabled": true,
+    "profile": "knowledge",
+    "name": "求知研究院",
+    "english": "KNOWLEDGE LAB",
+    "tagline": "理解原理，解决问题",
+    "bio": "围绕问题持续学习，把理解带回实践。",
+    "sopEnabled": true,
+    "sopKind": "general",
+    "sop": {
+      "general": {
+        "title": "继续一起探索",
+        "intro": "文章之外，也欢迎通过公众号与加号实验室，继续阅读和交流。",
+        "items": ["**微信公众号**：阅读与主题整理", "**加号实验室**：项目与实践记录"],
+        "cta": "欢迎持续关注，后续内容会在这里更新。"
+      },
+      "paid": {"title": "服务介绍", "intro": "", "items": [], "cta": ""}
+    },
+    "entries": [
+      {"enabled": true, "label": "微信公众号", "caption": "求知研究院", "image": "", "url": ""},
+      {"enabled": true, "label": "加号实验室", "caption": "项目与实践", "image": "", "url": ""},
+      {"enabled": false, "label": "联系与反馈", "caption": "交流与建议", "image": "", "url": ""},
+      {"enabled": false, "label": "更多内容", "caption": "按实际入口填写", "image": "", "url": ""}
+    ],
+    "platformsTitle": "内容与交流入口：",
+    "platforms": "微信公众号 · 加号实验室"
+  },
+  "style": {"radius": 24, "gap": 10, "qrRadius": 12, "padding": 16, "titleSize": 28, "sopTitleSize": 20, "panelOpacity": 0.45, "simplePanelOpacity": 0.18, "textShade": 0.36, "platformsSize": 11},
+  "image": {"maxInputBytes": 2097152, "maxEdge": 768, "maxDataLength": 1000000}
+}

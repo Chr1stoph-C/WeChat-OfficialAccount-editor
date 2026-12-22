@@ -1,0 +1,15 @@
+{
+  "bento": {
+    "ratio": [
+      190,
+      121
+    ],
+    "gap": 8,
+    "outerReferenceWidth": 335
+  },
+  "chapter": {
+    "badgeWidth": 72,
+    "badgeHeight": 73,
+    "titleGap": 12
+  }
+}

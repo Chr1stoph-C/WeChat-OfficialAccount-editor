@@ -1,0 +1,10 @@
+{
+  "direction": "45deg",
+  "stops": [
+    0,
+    50,
+    100
+  ],
+  "warmLightPosition": "95% 0%",
+  "note": "渐变方向与柔光范围由原 SVG 转换为 CSS；浏览器重建参数，不宣称逐像素一致。"
+}

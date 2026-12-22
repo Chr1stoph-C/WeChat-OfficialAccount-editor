@@ -1,0 +1,15 @@
+{
+  "fontFamily": "-apple-system, BlinkMacSystemFont, \"PingFang SC\", sans-serif",
+  "body": {
+    "fontSize": 16,
+    "fontWeight": 400,
+    "lineHeight": 1.7,
+    "letterSpacing": 0.5
+  },
+  "heading": {
+    "h1": 32,
+    "h2": 24,
+    "h3": 19,
+    "fontWeight": 600
+  }
+}

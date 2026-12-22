@@ -1,0 +1,34 @@
+{
+  "source": "创意组件库 DD-005.02 / DD-005.03 / DD-005.07；小卡新增为无箭头的并列布局",
+  "outerRadius": 24,
+  "innerRadius": 18,
+  "gap": 8,
+  "warmOpacity": 1,
+  "warmEnd": 95,
+  "concept": {
+    "outerOpacity": 0.55,
+    "innerWhite": 0.68,
+    "innerMinHeight": 239,
+    "labelSize": 8,
+    "acronymSize": 80,
+    "titleSize": 26,
+    "englishSize": 12,
+    "bodySize": 16,
+    "ruleWidth": 3,
+    "ruleMinHeight": 112
+  },
+  "medium": {
+    "outerOpacity": 0.55,
+    "innerWhite": 0.72,
+    "labelSize": 9,
+    "titleSize": 23,
+    "bodySize": 16
+  },
+  "smallRow": {
+    "outerOpacity": 1,
+    "innerWhite": [0.72, 0.8, 0.72],
+    "labelSize": 9,
+    "titleSize": 16,
+    "bodySize": 14
+  }
+}

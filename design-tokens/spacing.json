@@ -1,0 +1,20 @@
+{
+  "viewport": 375,
+  "pagePadding": 8,
+  "contentWidth": 359,
+  "paragraphGap": 12,
+  "headings": {
+    "h1": {
+      "top": 32,
+      "bottom": 24
+    },
+    "h2": {
+      "top": 24,
+      "bottom": 16
+    },
+    "h3": {
+      "top": 20,
+      "bottom": 12
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "computer": {
+    "name": "计算机技术",
+    "primary": "#5858BE",
+    "secondary": "#709DCA",
+    "tertiary": "#B5D8DA",
+    "ink": "#5056A9",
+    "english": "COMPUTER SCIENCE"
+  }
+}

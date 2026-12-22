@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "brand": {"name": "求知研究院", "english": "KNOWLEDGE LAB", "slogan": "未知，远多于已知。", "footer": "KEEP EXPLORING.", "description": ""},
+  "channelPresets": [
+    {"id": "wechat", "name": "微信公众号"},
+    {"id": "bilibili", "name": "哔哩哔哩"},
+    {"id": "xiaohongshu", "name": "小红书"},
+    {"id": "zhihu", "name": "知乎"},
+    {"id": "channels", "name": "视频号"},
+    {"id": "douyin", "name": "抖音"},
+    {"id": "website", "name": "独立网站"},
+    {"id": "custom", "name": "自定义渠道"}
+  ],
+  "defaultChannels": ["wechat", "bilibili", "xiaohongshu"],
+  "adapters": {
+    "wechat": {"name": "微信公众号 · 二维码", "mode": "qr", "maxColumns": 3},
+    "xiaohongshu": {"name": "小红书 · 站内账号预设", "mode": "account", "maxColumns": 3},
+    "bilibili": {"name": "B站 · 站内账号预设", "mode": "account", "maxColumns": 3},
+    "generic": {"name": "通用 · 可选二维码", "mode": "qr", "maxColumns": 3}
+  },
+  "style": {"padding": 12, "lineWidth": 3, "headingInset": 11, "englishSize": 10, "englishSpacing": 3.2, "nameSize": 32, "sloganSize": 18, "footerSize": 10, "footerSpacing": 2.8, "gap": 12, "rowGap": 20, "minCellWidth": 84, "maxQrSize": 128, "qrPadding": 8, "labelSize": 12},
+  "limits": {"maxChannels": 64, "maxInputBytes": 2097152, "maxImageEdge": 768, "maxDataLength": 1100000, "maxTemplateBytes": 75000000}
+}

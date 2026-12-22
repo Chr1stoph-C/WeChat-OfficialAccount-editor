@@ -1,0 +1,17 @@
+{
+  "defaultArticle": "mist",
+  "defaultPage": "mist",
+  "presets": {
+    "mist": {"name":"栏目柔光 · 跟随色卡"},
+    "white": {"name":"纯白"},
+    "paper": {"name":"暖纸色"},
+    "color": {"name":"自定义纯色"},
+    "image": {"name":"本地图片"}
+  },
+  "paperColor": "#FAF8F3",
+  "defaultColor": "#F4F5FB",
+  "imageWash": 88,
+  "maxInputBytes": 10485760,
+  "maxImageEdge": 1600,
+  "maxImageDataLength": 450000
+}

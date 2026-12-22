@@ -1,0 +1,12 @@
+{
+  "bentoWhite": [
+    0.72,
+    0.8,
+    0.72
+  ],
+  "chapterWhite": 0.72,
+  "chapterBadgeWhite": 0.48,
+  "footerGradient": 0.45,
+  "footerWhite": 0.68,
+  "shadow": "0 3px 10px rgba(0,0,0,0.06)"
+}

@@ -1,0 +1,21 @@
+{
+  "headerStyle": "three-dots",
+  "chapterStyle": "numbered-window",
+  "chapterTitleSize": 32,
+  "listTextInset": 35,
+  "listPadding": 31,
+  "listItemPadding": 4,
+  "bodyTextIndent": 0,
+  "note": "品牌开头采用第三张参考图；正文 # 章节恢复大编号与右侧标题的横向双层窗口，章节颜色继续跟随栏目。列表不使用表格。",
+  "chapterNumberSize": 39,
+  "chapterBadgeWidth": 72,
+  "chapterGap": 12,
+  "ruleWidth": 3,
+  "ruleGap": 4,
+  "sectionTitleSize": 20,
+  "quoteBackground": "none",
+  "readingInset": 7,
+  "cardInset": 18,
+  "readingAnchor": "body",
+  "readingNote": "正文、分级小标题、引用和脚注从版心内侧 7px 起排。章号和卡片主要文字保留 18px 的框内留白。"
+}

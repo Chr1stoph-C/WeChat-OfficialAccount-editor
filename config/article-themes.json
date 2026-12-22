@@ -1,0 +1,46 @@
+{
+  "edition": "combined",
+  "storagePrefix": "wechatOfficialEditor.duo",
+  "default": "modern",
+  "themes": {
+    "modern": {
+      "name": "现代 · 计算机技术"
+    },
+    "classical-crimson": {
+      "name": "古典 · 玄黑朱金",
+      "primary": "#8F1638",
+      "secondary": "#CFA45D",
+      "tertiary": "#F4E6D0",
+      "ink": "#76213D",
+      "paper": "#FCF7EF",
+      "tint": "#F5EEE4",
+      "gold": "#BE914B",
+      "panel": "#171F21",
+      "panelInk": "#FFF2DB",
+      "badge": "#FFF0D6",
+      "badgeInk": "#1C2528",
+      "dots": [
+        "#FFF2DB",
+        "#CFA45D",
+        "#A62040"
+      ],
+      "asset": "assets/themes/classical/crimson-clouds-trim.png",
+      "ornament": {
+        "width": 960,
+        "height": 320,
+        "bottomPadding": 55,
+        "chapterWidth": 140,
+        "brandWidth": 135,
+        "crop": 2,
+        "chapterRight": -12
+      },
+      "titleFoil": {
+        "edge": "#CFA45D",
+        "highlight": "#F4DFBB",
+        "shade": "#98743C"
+      },
+      "texture": "silk",
+      "frameAccent": "#8F1638"
+    }
+  }
+}
