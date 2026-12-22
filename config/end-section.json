@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "profiles": {
-    "knowledge": {"name": "求知研究院", "english": "KNOWLEDGE LAB", "tagline": "理解原理，解决问题"},
+    "knowledge": {"name": "求知研究者", "english": "KNOWLEDGE LAB", "tagline": "理解原理，解决问题"},
     "lab": {"name": "加号实验室", "english": "PLUS LAB", "tagline": "项目、实践与持续学习"}
   },
   "defaults": {
     "enabled": true,
     "profile": "knowledge",
-    "name": "求知研究院",
+    "name": "求知研究者",
     "english": "KNOWLEDGE LAB",
     "tagline": "理解原理，解决问题",
     "bio": "围绕问题持续学习，把理解带回实践。",
@@ -23,7 +23,7 @@
       "paid": {"title": "服务介绍", "intro": "", "items": [], "cta": ""}
     },
     "entries": [
-      {"enabled": true, "label": "微信公众号", "caption": "求知研究院", "image": "", "url": ""},
+      {"enabled": true, "label": "微信公众号", "caption": "求知研究者", "image": "", "url": ""},
       {"enabled": true, "label": "加号实验室", "caption": "项目与实践", "image": "", "url": ""},
       {"enabled": false, "label": "联系与反馈", "caption": "交流与建议", "image": "", "url": ""},
       {"enabled": false, "label": "更多内容", "caption": "按实际入口填写", "image": "", "url": ""}

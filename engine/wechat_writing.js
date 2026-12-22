@@ -244,7 +244,7 @@ async function download(includeTitle){
   const clone=includeTitle?cleanArticle(article,{includeTitle}):assets.apply(cleanArticle(article));if(!clone)return;
   const safeTitle=capturedTitle.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
   const html='<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="self-ui-version" content="'+Theme.data.version+'"><title>'+safeTitle+'</title><body style="margin:0;background:#fff;font-family:-apple-system,BlinkMacSystemFont,PingFang SC,sans-serif"><main style="max-width:'+widthSelect.value+'px;margin:auto">'+clone.outerHTML+'</main></body></html>';
-  offer(new Blob([html],{type:'text/html;charset=utf-8'}),'求知研究院-'+modes.active.toUpperCase()+'-'+styleName+(includeTitle?'-完整预览.html':'-公众号正文.html'));status.textContent=includeTitle?'已下载原结构本地预览，标题和编号仍为文字；本地显示不代表微信验收通过。':'已下载原结构可编辑HTML；请在公众号改字、保存重开并手机预览后核对。';
+  offer(new Blob([html],{type:'text/html;charset=utf-8'}),Theme.data.brand.nameCN+'-'+modes.active.toUpperCase()+'-'+styleName+(includeTitle?'-完整预览.html':'-公众号正文.html'));status.textContent=includeTitle?'已下载原结构本地预览，标题和编号仍为文字；本地显示不代表微信验收通过。':'已下载原结构可编辑HTML；请在公众号改字、保存重开并手机预览后核对。';
   }catch(error){status.textContent='未能生成：'+error.message+'。可使用Chrome重试，或选择简化兼容版。';}finally{button.disabled=false;}
 }
 document.getElementById('download-html').addEventListener('click',()=>download(false));

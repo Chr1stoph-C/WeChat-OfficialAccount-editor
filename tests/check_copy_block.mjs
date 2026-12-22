@@ -79,7 +79,7 @@ try{
    assert.equal(c.count,1,name);assert.equal(c.children,1,name);assert.equal(c.extra||c.edit,false,name);
    assert.equal(c.hr,type==='divider',name);
    for(const text of [c.text,c.plain]){
-     assert.doesNotMatch(text,/哨兵|求知研究院|\*\*/,name);
+     assert.doesNotMatch(text,/哨兵|求知研究者|\*\*/,name);
      for(const [other,fields] of Object.entries(cases))for(const field of fields){
        const part=field.replaceAll('**','').split('\n')[0];
        assert.equal(text.includes(part),other===type,name+' '+part+' / '+text);
@@ -108,6 +108,9 @@ try{
  const classics=Object.keys(config.themes).filter(id=>id!=='modern');
  assert.deepEqual(themes,[...modern,...classics]);
  assert.equal(await ev("document.getElementById('writing-theme').value"),themes[0]);
+ const brand=JSON.parse(await fs.readFile(new URL('../design-tokens/brand.json',import.meta.url))).nameCN;
+ assert.equal(await ev("document.title"),brand+' · 微信公众号文章写作');
+ assert.equal(await ev("document.getElementById('end-name').value"),brand);
  for(const mode of ['v3','v2','v1']){
    await change('writing-mode',mode);
    await ev("SelfUiWriting.blocks.restore("+JSON.stringify({schema:2,blocks})+");SelfUiWriting.finishEditing();document.querySelector('#save-draft').click()");
@@ -118,6 +121,12 @@ try{
      for(const version of ['full','simple']){
        await ev("document.querySelector('[data-version-button="+version+"]').click()");
        await wait("!document.querySelector('#article-"+version+"').parentElement.hidden");
+       const names=await ev(`(()=>{
+         const article=document.getElementById('article-${version}');
+         return [article,SelfUiWriting.copyArticle(article)].flatMap(root=>
+           ['[data-color-role=brand-heading]','[data-brand-identity]'].map(selector=>root.querySelector(selector)?.textContent));
+       })()`);
+       assert(names.every(text=>text?.includes(brand)),theme+' / '+version+' / brand');
        for(const type of (mode==='v3'?Object.keys(cases):['h1','h2']))await test(type,theme,version,mode);
        assert.deepEqual(await draft(),saved,'Changed the draft');
      }
@@ -186,7 +195,7 @@ try{
     window.downloads=[];
     const create=URL.createObjectURL.bind(URL);
     URL.createObjectURL=blob=>{downloads.push(blob);return create(blob)};
-    HTMLAnchorElement.prototype.click=()=>{};
+    HTMLAnchorElement.prototype.click=function(){window.downloadName=this.download};
  })()`);
  await change('preview-width','578');
  await change('background-preset','paper');
@@ -195,7 +204,7 @@ try{
     document.getElementById('${id}').click();
     if(downloads.length===count)return null;
     const d=new DOMParser().parseFromString(await downloads.at(-1).text(),'text/html');
-    return {title:d.querySelector('[data-component=article-title]')?.textContent||'',
+    return {filename:window.downloadName,title:d.querySelector('[data-component=article-title]')?.textContent||'',
       header:d.querySelector('[data-component=chapter] h1')?.textContent,
       cloud:d.querySelector('[data-classical-ornament]')?.style.backgroundImage.slice(0,36)||'',
       edited:!!d.querySelector('[contenteditable],[data-edit-key]'),
@@ -210,6 +219,7 @@ try{
       await ev("document.querySelector('[data-version-button="+version+"]').click()");
       const withMotif=classic&&version==='full';
       const preview=await download('download-preview');
+      assert(preview.filename.startsWith(brand+'-'));
       assert.equal(preview.title,'独立标题');
       assert.equal(preview.edited,false);
       assert.equal(preview.signoff,true);
@@ -219,6 +229,7 @@ try{
         await change('decoration-url','https://mmbiz.qpic.cn/fixture');
       }
       const body=await download('download-html');
+      assert(body.filename.startsWith(brand+'-'));
       assert.equal(body.title,'');
       assert.equal(body.header,'前文哨兵');
       assert.equal(body.cloud.includes('mmbiz.qpic.cn'),withMotif);

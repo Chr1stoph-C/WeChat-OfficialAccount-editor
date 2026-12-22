@@ -229,7 +229,7 @@ def build():
     simple=article(False)
     # 古典题头留在正文外的模板中，避免隐藏文字进入复制内容。
     header_template='' if APPEARANCE['edition']!='combined' else '<template id="classical-brand-header">'+classical_brand_header()+'</template>'
-    html='''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>求知研究院 · 微信公众号文章写作</title><style>'''+PAGE_CSS+'''</style></head><body><div class="workspace"><aside class="guide"><p class="eyebrow">KNOWLEDGE LAB / WECHAT TEST</p><h2>微信公众号<br>文章写作与排版</h2><p class="muted">选择文章栏目，在预览里编辑文字。<br>复制或下载排版后，到公众号保存草稿。</p>
+    html='''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>''' + escape(BRAND['nameCN']) + ''' · 微信公众号文章写作</title><style>'''+PAGE_CSS+'''</style></head><body><div class="workspace"><aside class="guide"><p class="eyebrow">KNOWLEDGE LAB / WECHAT TEST</p><h2>微信公众号<br>文章写作与排版</h2><p class="muted">选择文章栏目，在预览里编辑文字。<br>复制或下载排版后，到公众号保存草稿。</p>
 <div class="version-list"><button type="button" data-version-button="full" aria-pressed="true">完整视觉版</button><button type="button" data-version-button="simple" aria-pressed="false">简化兼容版</button></div>
 <label for="article-title">标题单独填入公众号标题栏</label><input id="article-title" readonly value="'''+escape(DATA['title'],quote=True)+'''">
 <div class="actions"><button class="primary" type="button" id="copy-body">复制当前正文</button><button type="button" id="select-body">选中正文</button><button type="button" id="copy-title">复制标题</button></div><p id="copy-status" role="status" aria-live="polite">仅复制当前版本正文，不含本栏说明与外部标题。</p>

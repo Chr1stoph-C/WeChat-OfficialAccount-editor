@@ -4,7 +4,7 @@
 
 以下内容单独管理，不包含在上述代码许可范围内。
 
-- 「求知研究院」「KNOWLEDGE LAB」「加号实验室」等品牌名称、标识及品牌文案。
+- 「求知研究者」「KNOWLEDGE LAB」「加号实验室」等品牌名称、标识及品牌文案。
 - examples/article.json 中的示例文章正文和 docs 目录里的预览图片。
 - 玄黑朱金云纹原图 assets/themes/classical/crimson-clouds-trim.png 及其内嵌副本。
 

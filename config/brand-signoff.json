@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "brand": {"name": "求知研究院", "english": "KNOWLEDGE LAB", "slogan": "未知，远多于已知。", "footer": "KEEP EXPLORING.", "description": ""},
+  "brand": {"name": "求知研究者", "english": "KNOWLEDGE LAB", "slogan": "未知，远多于已知。", "footer": "KEEP EXPLORING.", "description": ""},
   "channelPresets": [
     {"id": "wechat", "name": "微信公众号"},
     {"id": "bilibili", "name": "哔哩哔哩"},
